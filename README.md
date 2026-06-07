@@ -18,7 +18,6 @@ CreatorsHub is a dynamic platform designed for creators to showcase their portfo
 - **Socket.io**: Powers real-time messaging and notifications.
 - **JWT (JSON Web Tokens)**: Secure authentication and session management.
 - **Multer**: Middleware for handling `multipart/form-data` (file uploads).
-- **WebRTC**: Peer-to-peer audio/video calling capabilities for real-time interaction.
 
 ## ✨ Key Features
 
@@ -27,7 +26,6 @@ CreatorsHub is a dynamic platform designed for creators to showcase their portfo
 - **Creator Discovery**: Search and discover other creators based on skills and interests.
 - **Collaboration System**: Send and manage collaboration requests.
 - **Real-time Messaging**: Instant chat with support for file, image, and video sharing.
-- **📞Audio calls**: High-quality, low-latency peer-to-peer communication powered by **WebRTC**.
 - **Dashboard**: Centralized hub for tracking your activities and collaborations.
 
 ## 📁 Project Structure
@@ -57,10 +55,9 @@ CreatorsHub/
 - Users register with credentials, which are hashed using **Bcrypt** before storage.
 - Authentication is handled via **JWT**. Tokens are issued upon login and validated using a custom `protect` middleware for subsequent API calls.
 
-### 2. Real-time Communication & WebRTC
+### 2. Real-time Communication
 - **Socket.io** enables instantaneous message delivery and serves as the signaling layer for media connections.
 - When a user sends a message, it is persisted in MongoDB and simultaneously emitted to the recipient's socket.
-- **WebRTC Integration**: For audio and video calling, the server acts as a signaling channel to exchange ICE candidates and SDP offers/answers between peers, establishing a direct P2P connection for high-quality media streaming.
 
 ### 3. File Storage Process
 - **Multer** is configured to handle file uploads.
